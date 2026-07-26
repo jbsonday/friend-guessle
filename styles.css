@@ -1,0 +1,210 @@
+body {
+
+    font-family: Arial, sans-serif;
+
+    background: #f3f4f6;
+
+    margin: 0;
+
+}
+
+
+.container {
+
+    max-width: 750px;
+
+    margin: 40px auto;
+
+    padding: 20px;
+
+    text-align: center;
+
+}
+
+
+
+h1 {
+
+    font-size: 36px;
+
+}
+
+
+
+.search-container {
+
+    position: relative;
+
+    margin-top: 25px;
+
+}
+
+
+
+.search-box {
+
+    width: 90%;
+
+    padding: 14px;
+
+    font-size: 18px;
+
+    border-radius: 8px;
+
+    border: 1px solid #ccc;
+
+}
+
+
+
+#suggestions {
+
+    position: absolute;
+
+    width: 90%;
+
+    left: 5%;
+
+    background: white;
+
+    border-radius: 8px;
+
+    border: 1px solid #ddd;
+
+    overflow: hidden;
+
+    z-index: 10;
+
+}
+
+
+
+.suggestion {
+
+    padding: 12px;
+
+    cursor: pointer;
+
+}
+
+
+
+.suggestion:hover {
+
+    background: #eee;
+
+}
+
+
+
+.guess-card {
+
+    background: white;
+
+    margin-top: 25px;
+
+    padding: 20px;
+
+    border-radius: 15px;
+
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+
+}
+
+
+
+.tile-container {
+
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+
+    gap: 12px;
+
+}
+
+
+
+.tile {
+
+    border-radius: 12px;
+
+    padding: 12px;
+
+    color: white;
+
+    min-height: 90px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+}
+
+
+
+.tile-label {
+
+    font-size: 12px;
+
+    opacity: .8;
+
+}
+
+
+
+.tile-value {
+
+    font-size: 20px;
+
+    font-weight: bold;
+
+    margin: 8px 0;
+
+}
+
+
+
+.tile-icon {
+
+    font-size: 18px;
+
+}
+
+
+
+.exact {
+
+    background: #22c55e;
+
+}
+
+
+
+.different {
+
+    background: #9ca3af;
+
+}
+
+
+
+.direction {
+
+    background: #f59e0b;
+
+}
+
+
+
+#gameMessage {
+
+    font-size: 20px;
+
+    font-weight: bold;
+
+    margin-top: 15px;
+
+}

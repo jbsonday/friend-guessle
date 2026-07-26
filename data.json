@@ -1,0 +1,46 @@
+[
+    {
+        "name": "Alex",
+        "age": 29,
+        "height": 71,
+        "state": "Ohio",
+        "hair": "Brown",
+        "pets": 1
+    },
+
+    {
+        "name": "Brooke",
+        "age": 27,
+        "height": 65,
+        "state": "Michigan",
+        "hair": "Blonde",
+        "pets": 2
+    },
+
+    {
+        "name": "Chris",
+        "age": 31,
+        "height": 73,
+        "state": "Ohio",
+        "hair": "Black",
+        "pets": 0
+    },
+
+    {
+        "name": "Dana",
+        "age": 25,
+        "height": 68,
+        "state": "Kentucky",
+        "hair": "Red",
+        "pets": 3
+    },
+
+    {
+        "name": "Emily",
+        "age": 30,
+        "height": 66,
+        "state": "Indiana",
+        "hair": "Brown",
+        "pets": 1
+    }
+]

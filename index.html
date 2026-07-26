@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Friend Guessle</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+    <header>
+
+        <h1 id="gameTitle">
+            Friend Guessle
+        </h1>
+
+
+        <p class="subtitle">
+            Guess today's mystery person.
+        </p>
+
+
+        <p id="guessCounter">
+            Guesses: 0 / 8
+        </p>
+
+
+        <p id="gameMessage"></p>
+
+
+    </header>
+
+
+
+    <div class="search-container">
+
+
+        <input
+
+            id="searchBox"
+
+            class="search-box"
+
+            type="text"
+
+            placeholder="Search for a person..."
+
+        >
+
+
+        <div id="suggestions"></div>
+
+
+    </div>
+
+
+
+
+    <div id="guessHistory"></div>
+
+
+</div>
+
+
+
+<script src="config.js"></script>
+
+<script src="game.js"></script>
+
+<script src="compare.js"></script>
+
+<script src="ui.js"></script>
+
+<script src="search.js"></script>
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
